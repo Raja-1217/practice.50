@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+        header{
+            height: 100vh;
+            width: 100%;
+            background: url(images/background.png);
+            background-position: center;
+        }
+        nav{
+          position: fixed;
+          left: 0;
+          top: 0;
+          width: 100%;
+            /* background: red; */
+        }
+        .navbar{
+            width: 90%;
+            /* background: pink; */
+            margin: 20px auto 20px auto;
+            align-items: center;
+            justify-content: space-between;
+            display: flex;
+        }
+        .logo{
+            height: 80px;
+            width: 150px;
+
+        }
+        .logo img{
+            height: 100%;
+            width: 100%;
+            object-fit: contain;
+        }
+        .menu{
+            display: flex;
+        }
+        .menu li{
+            list-style: none;
+            margin: 0 10px;
+        }
+        li a {
+            font-size: 17px;
+            color: #2c3e50;
+            font-weight: 500;
+            text-decoration: none;
+        }
+        li a :hover{
+            color:#000
+        }
+        .search-box{
+            position: relative;
+            height: 50px;
+            width: 150px;
+
+        }
+        .search-box input[type="text"]{
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 100%;
+            outline: none;
+            border: 2px solid #2c3e50;
+            border-radius: 8px;
+            padding: 0 10px 0 40px;
+        }
+        .content{
+            position: absolute;
+            top:33%;
+            left: 7%;
+        }
+        .content .text{
+            font-size: 27px;
+            color: #2c3e50;
+        }
+        .name{
+            font-size: 75px;
+            color: #2c3e50;
+            margin: -2px 0 0 -3px;
+        }
+        .job{
+            font-size: 40px;
+            color: #2c3e50;
+            display: flex;
+        }
+        .typing-text{
+            white-space: nowrap;
+            overflow: hidden;
+            border-right: 4px solid #1de2d1;
+            color: #1de2d1;
+            margin-left: 10px;
+            animation: typing 5s steps(15) infinite;
+            
+        }
+        @keyframes typing{
+            0%{
+                width: 0ch;
+            }
+            50%{
+                width: 15ch;
+            }
+            100%{
+                width: 0ch;
+            }
+        }
+
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="navbar">
+                <div class="logo">
+                    <img src="images/logo.png" alt="">
+                </div>
+                <ul class="menu">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Latest</a></li>
+                    <li><a href="#">Category</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+                <div class="search-box">
+                    <input type="text" name="" id=""placeholder="Search here...">
+                </div> 
+            </div>
+        </nav>
+        <div class="content">
+            <div class="text-content">
+                <div class="text">Hello,it's me</div>
+                <div class="name">Don Bosco</div>
+                <div class="job">
+                    <span>And, I'm a</span>
+                    <div class="typing-text">
+                        <span>Youtuber,</span>
+                        <span>Blogger</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+</body>
+</html>
